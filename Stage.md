@@ -1,4 +1,4 @@
-Eine Stage kann durch ein Scriptable Object dargestellt werden.
+Eine Stage/Level kann durch ein Scriptable Object dargestellt werden.
 
 ## Code-Sample
 ```c#
