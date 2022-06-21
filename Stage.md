@@ -10,9 +10,9 @@ public class StageSO : ScriptableObject
     //Mögliche Blöcke die in dem Level/Stage vorkommen können
     public GameObject[] possibleBlocks;
 
-    /* Lösung bspw. vorgebenes Muster. Könnte auch Enum Array sein, da
+    /* Lösung bspw. vorgebenes Muster. Könnte auch ein Enum Array sein, da
      * nur die Reihenfolge der Blockwerte eine Rolle spielt.
      */
-    public GameObject[] templateBlocks;
+    public BlockTypes[] templateBlocks;
 }
 ```

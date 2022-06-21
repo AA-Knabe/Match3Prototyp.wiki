@@ -6,7 +6,7 @@ Die unterschiedlichen Blöcke können mit einem _enum_ definiert werden. Für je
 interface BlockInterface
 {
     //Wert des Blocks
-    BlockEnum value; 
+    BlockTypes value; 
 
     //Platz im Grid
     Point index;    
@@ -19,10 +19,10 @@ interface BlockInterface
 ```
 
 ```c#
-public enum BlockEnum {
+public enum BlockTypes {
     Blau,
     Rot,
-    Grün,
+    Gruen,
     Orange,
     Lila,
     Sonderblock1,
