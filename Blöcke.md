@@ -6,10 +6,10 @@ Die unterschiedlichen Blöcke können mit einem _enum_ definiert werden. Für je
 interface BlockInterface
 {
     //Wert des Blocks
-    BlockTypes value; 
+    public BlockTypes value; 
 
     //Platz im Grid
-    Point index;    
+    public Point index;    
     
     /* Methode die beim Lösen eines Blockes etwas auslöst.
      * Bspw: Alle Blocke in einer Reihe zerstören
