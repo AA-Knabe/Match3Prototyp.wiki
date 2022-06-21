@@ -3,7 +3,7 @@ Die unterschiedlichen Blöcke können mit einem _enum_ definiert werden. Für je
 
 ## Code-Samples
 ```c#
-interface BlockInterface
+public class BlockInterface
 {
     //Wert des Blocks
     public BlockTypes value; 
